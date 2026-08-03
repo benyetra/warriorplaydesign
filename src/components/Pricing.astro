@@ -1,0 +1,21 @@
+---
+import { site } from '../content/site';
+---
+
+<section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+  <p class="section__eyebrow">Pricing</p>
+  <h2 class="section__title" id="pricing-title">Per-play rates with batch discounts</h2>
+  <p class="section__lede">{site.pricingBlurb}</p>
+  <p class="pricing__note">
+    These rates are starting guidance — final quotes are confirmed after you share scope. There is no online checkout.
+  </p>
+  <a class="button button--primary" href="#contact">Request a quote</a>
+</section>
+
+<style>
+  .pricing__note {
+    max-width: 40rem;
+    margin: 1.25rem 0 2rem;
+    color: color-mix(in srgb, var(--chalk) 80%, transparent);
+  }
+</style>

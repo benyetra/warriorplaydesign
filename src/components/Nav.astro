@@ -1,0 +1,65 @@
+---
+import { site } from '../content/site';
+---
+
+<header class="nav">
+  <nav class="nav__inner">
+    <a class="nav__brand" href="#top">{site.brand}</a>
+    <ul class="nav__links" role="list">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: var(--navy);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+  }
+
+  .nav__brand {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--outline);
+    letter-spacing: 0.02em;
+  }
+
+  .nav__brand:hover {
+    color: var(--carolina);
+    text-decoration: none;
+  }
+
+  .nav__links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    flex-wrap: wrap;
+  }
+
+  .nav__links a {
+    color: var(--chalk);
+  }
+
+  .nav__links a:hover {
+    color: var(--carolina);
+  }
+</style>

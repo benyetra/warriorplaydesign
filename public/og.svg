@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Warrior Play Design  Custom Football Playbook Animation">
+  <rect width="1200" height="630" fill="#081830" />
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#5088c0" stroke-width="4" />
+
+  <g stroke="#5088c0" stroke-width="3" opacity="0.5">
+    <line x1="120" y1="470" x2="420" y2="240" />
+    <line x1="420" y1="240" x2="700" y2="300" />
+    <line x1="700" y1="300" x2="1040" y2="160" />
+  </g>
+  <circle cx="120" cy="470" r="10" fill="#5088c0" />
+  <circle cx="420" cy="240" r="10" fill="#5088c0" />
+  <circle cx="700" cy="300" r="10" fill="#5088c0" />
+  <circle cx="1040" cy="160" r="10" fill="#f5f7fa" />
+
+  <text
+    x="90"
+    y="150"
+    font-family="'Barlow Condensed', sans-serif"
+    font-weight="700"
+    font-size="88"
+    fill="#f5f7fa"
+    letter-spacing="1"
+  >Warrior Play Design</text>
+
+  <text
+    x="90"
+    y="560"
+    font-family="'Source Sans 3', sans-serif"
+    font-weight="600"
+    font-size="34"
+    fill="#5088c0"
+  >Custom football playbook animation for coaches</text>
+</svg>

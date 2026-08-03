@@ -1,0 +1,62 @@
+---
+import { site } from '../content/site';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__brand">{site.brand}</p>
+    <p class="footer__copyright">
+      &copy; {year} {site.brand}. All rights reserved.
+    </p>
+    <ul class="footer__links" role="list">
+      <li>
+        <a href={`mailto:${site.email}`}>{site.email}</a>
+      </li>
+      <li>
+        <a href={site.youtubeChannelUrl} target="_blank" rel="noopener noreferrer">
+          YouTube
+        </a>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: var(--navy);
+  }
+
+  .footer__inner {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .footer__brand {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--outline);
+  }
+
+  .footer__copyright {
+    color: var(--chalk);
+    font-size: 0.875rem;
+  }
+
+  .footer__links {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer__links a {
+    color: var(--carolina);
+  }
+</style>
