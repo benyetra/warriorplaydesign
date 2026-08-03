@@ -1,0 +1,72 @@
+---
+import { getVisiblePortfolio } from '../content/portfolio';
+import { site } from '../content/site';
+import VideoFacade from './VideoFacade.astro';
+
+const items = getVisiblePortfolio();
+---
+
+<section class="section work" id="work" aria-labelledby="work-title">
+  <p class="section__eyebrow">Work</p>
+  <h2 class="section__title" id="work-title">Sample play animations</h2>
+  <p class="section__lede">
+    Watch short clips that show how Warrior Play Design turns concepts into clear visuals for coaches and players.
+  </p>
+
+  <ul class="work__list" role="list">
+    {
+      items.map((item) => (
+        <li class="work__item">
+          <div class="work__copy">
+            <h3 class="work__title">{item.title}</h3>
+            <p class="work__description">{item.description}</p>
+          </div>
+          {item.youtubeId && <VideoFacade youtubeId={item.youtubeId} title={item.title} />}
+        </li>
+      ))
+    }
+  </ul>
+
+  <p class="work__channel">
+    More samples live on
+    <a href={site.youtubeChannelUrl} target="_blank" rel="noopener noreferrer">
+      Peter’s YouTube channel
+    </a>.
+  </p>
+</section>
+
+<style>
+  .work__list {
+    display: grid;
+    gap: 3rem;
+    margin-top: 2.5rem;
+  }
+
+  .work__item {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .work__title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .work__description {
+    color: color-mix(in srgb, var(--chalk) 85%, transparent);
+    max-width: 40rem;
+  }
+
+  .work__channel {
+    margin-top: 2.5rem;
+    font-weight: 600;
+  }
+
+  @media (min-width: 900px) {
+    .work__item {
+      grid-template-columns: minmax(14rem, 0.9fr) minmax(0, 1.4fr);
+      align-items: start;
+      gap: 2rem;
+    }
+  }
+</style>
