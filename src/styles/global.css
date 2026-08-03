@@ -81,6 +81,128 @@ ol[role='list'] {
   outline-offset: 2px;
 }
 
+.section {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+}
+
+.section__eyebrow {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--carolina);
+  margin-bottom: 0.75rem;
+}
+
+.section__title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 1rem;
+}
+
+.section__lede {
+  max-width: 40rem;
+  font-size: 1.125rem;
+  color: color-mix(in srgb, var(--chalk) 85%, transparent);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.25rem;
+  border: 2px solid transparent;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.button:hover {
+  text-decoration: none;
+}
+
+.button--primary {
+  background-color: var(--carolina);
+  color: var(--ink);
+  border-color: var(--carolina);
+}
+
+.button--primary:hover {
+  background-color: color-mix(in srgb, var(--carolina) 88%, white);
+  color: var(--ink);
+}
+
+.button--secondary {
+  background-color: transparent;
+  color: var(--chalk);
+  border-color: var(--outline);
+}
+
+.button--secondary:hover {
+  border-color: var(--carolina);
+  color: var(--carolina);
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  border: 1px solid color-mix(in srgb, var(--outline) 25%, transparent);
+  background: color-mix(in srgb, var(--ink) 55%, var(--navy));
+  color: var(--chalk);
+  border-radius: 0.25rem;
+  padding: 0.7rem 0.85rem;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: 3px solid var(--carolina);
+  outline-offset: 2px;
+}
+
+.field__error {
+  color: #ffb4b4;
+  font-size: 0.875rem;
+  min-height: 1.25rem;
+}
+
+.field--honeypot {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
