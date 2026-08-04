@@ -8,20 +8,28 @@ export type PortfolioItem = {
 
 export const portfolio: PortfolioItem[] = [
   {
-    id: 'sample-1',
-    title: 'Portfolio sample 1',
+    id: '16-knife-vs-6-front',
+    title: '16 Knife vs 6 Front',
     description:
-      'Temporary placeholder embed — replace with a Warrior Play Design animation from Peter’s channel before soft launch.',
-    youtubeId: 'caij2IvlaxI',
-    tags: ['placeholder'],
+      'Offensive concept animation showing 16 Knife against a 6-front look.',
+    youtubeId: 'T7sNXNfmVag',
+    tags: ['offense'],
   },
   {
-    id: 'sample-2',
-    title: 'Portfolio sample 2',
+    id: 'wall-vs-5',
+    title: 'Wall vs 5',
     description:
-      'Temporary placeholder embed — replace with a Warrior Play Design animation from Peter’s channel before soft launch.',
-    youtubeId: 'tQCrbpm1xck',
-    tags: ['placeholder'],
+      'Defensive wall concept visualized against a 5-man front.',
+    youtubeId: 'axan4-uFwik',
+    tags: ['defense'],
+  },
+  {
+    id: 'iso-vs-5-3-v1',
+    title: 'ISO vs 5 3 V1',
+    description:
+      'ISO concept animation versus a 5-3 look.',
+    youtubeId: 'EyWmjBSDQzs',
+    tags: ['offense'],
   },
 ];
 
