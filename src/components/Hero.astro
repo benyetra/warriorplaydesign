@@ -3,7 +3,17 @@ import { site } from '../content/site';
 ---
 
 <section class="hero" aria-labelledby="hero-brand">
-  <div class="hero__plane" aria-hidden="true"></div>
+  <div class="hero__visual" aria-hidden="true">
+    <img
+      class="hero__playbook"
+      src="/images/hero-playbook.svg"
+      alt=""
+      width="960"
+      height="720"
+      decoding="async"
+    />
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
   <div class="hero__content">
     <p class="hero__brand" id="hero-brand">{site.brand}</p>
     <h1 class="hero__headline">{site.tagline}</h1>
@@ -23,19 +33,42 @@ import { site } from '../content/site';
     align-items: end;
     overflow: hidden;
     background:
-      radial-gradient(circle at 18% 20%, color-mix(in srgb, var(--carolina) 28%, transparent), transparent 42%),
+      radial-gradient(circle at 18% 20%, color-mix(in srgb, var(--carolina) 22%, transparent), transparent 42%),
       linear-gradient(160deg, var(--ink) 0%, var(--navy) 55%, #0b2038 100%);
     border-bottom: 1px solid color-mix(in srgb, var(--outline) 12%, transparent);
   }
 
-  .hero__plane {
+  .hero__visual {
     position: absolute;
     inset: 0;
-    background-image:
-      linear-gradient(color-mix(in srgb, var(--outline) 8%, transparent) 1px, transparent 1px),
-      linear-gradient(90deg, color-mix(in srgb, var(--outline) 8%, transparent) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 85%);
+    pointer-events: none;
+  }
+
+  .hero__playbook {
+    position: absolute;
+    right: -6%;
+    top: 50%;
+    width: min(72vw, 46rem);
+    max-width: none;
+    height: auto;
+    transform: translateY(-46%) rotate(-2deg);
+    opacity: 0.92;
+    filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55));
+    animation: playbook-enter 900ms ease-out both;
+  }
+
+  .hero__shade {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(
+        105deg,
+        color-mix(in srgb, var(--ink) 92%, transparent) 0%,
+        color-mix(in srgb, var(--navy) 78%, transparent) 38%,
+        color-mix(in srgb, var(--navy) 35%, transparent) 62%,
+        transparent 82%
+      ),
+      linear-gradient(180deg, transparent 55%, color-mix(in srgb, var(--ink) 55%, transparent) 100%);
     pointer-events: none;
   }
 
@@ -57,6 +90,7 @@ import { site } from '../content/site';
     line-height: 0.95;
     color: var(--outline);
     margin-bottom: 1.25rem;
+    text-wrap: balance;
   }
 
   .hero__headline {
@@ -86,6 +120,49 @@ import { site } from '../content/site';
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+
+  @keyframes playbook-enter {
+    from {
+      opacity: 0;
+      transform: translateY(-42%) rotate(-2deg) scale(0.96);
+    }
+    to {
+      opacity: 0.92;
+      transform: translateY(-46%) rotate(-2deg) scale(1);
+    }
+  }
+
+  @media (max-width: 48rem) {
+    .hero__playbook {
+      right: -18%;
+      top: 18%;
+      width: min(110vw, 28rem);
+      transform: translateY(0) rotate(-3deg);
+      opacity: 0.45;
+      animation: none;
+    }
+
+    .hero__shade {
+      background:
+        linear-gradient(
+          180deg,
+          color-mix(in srgb, var(--ink) 55%, transparent) 0%,
+          color-mix(in srgb, var(--navy) 82%, transparent) 42%,
+          color-mix(in srgb, var(--ink) 88%, transparent) 100%
+        );
+    }
+
+    .hero__content {
+      padding-top: 6.5rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__content,
+    .hero__playbook {
+      animation: none;
     }
   }
 </style>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1c34"/>
+      <stop offset="100%" stop-color="#06101f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#5088c0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5088c0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="720" rx="28" fill="url(#board)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="url(#glow)" opacity="0.55"/>
+  <rect x="40" y="40" width="880" height="640" rx="14" stroke="#5088c0" stroke-width="2" opacity="0.45"/>
+
+  <g stroke="#f5f7fa" stroke-opacity="0.12" stroke-width="2">
+    <line x1="140" y1="80" x2="140" y2="640"/>
+    <line x1="280" y1="80" x2="280" y2="640"/>
+    <line x1="420" y1="80" x2="420" y2="640"/>
+    <line x1="560" y1="80" x2="560" y2="640"/>
+    <line x1="700" y1="80" x2="700" y2="640"/>
+    <line x1="840" y1="80" x2="840" y2="640"/>
+  </g>
+  <line x1="80" y1="360" x2="880" y2="360" stroke="#f5f7fa" stroke-opacity="0.18" stroke-width="3" stroke-dasharray="10 14"/>
+
+  <text x="92" y="348" fill="#5088c0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="2">LOS</text>
+
+  <g stroke="#f5f7fa" stroke-width="3.5" stroke-linecap="round">
+    <path d="M250 160l22 22M272 160l-22 22"/>
+    <path d="M370 148l22 22M392 148l-22 22"/>
+    <path d="M490 140l22 22M512 140l-22 22"/>
+    <path d="M610 148l22 22M632 148l-22 22"/>
+    <path d="M730 160l22 22M752 160l-22 22"/>
+    <path d="M340 230l18 18M358 230l-18 18"/>
+    <path d="M520 220l18 18M538 220l-18 18"/>
+    <path d="M680 230l18 18M698 230l-18 18"/>
+  </g>
+
+  <g>
+    <circle cx="280" cy="470" r="22" stroke="#5088c0" stroke-width="3.5"/>
+    <circle cx="400" cy="485" r="22" stroke="#5088c0" stroke-width="3.5"/>
+    <circle cx="500" cy="500" r="26" stroke="#f5f7fa" stroke-width="4"/>
+    <circle cx="600" cy="485" r="22" stroke="#5088c0" stroke-width="3.5"/>
+    <circle cx="720" cy="470" r="22" stroke="#5088c0" stroke-width="3.5"/>
+    <text x="500" y="508" text-anchor="middle" fill="#f5f7fa" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">QB</text>
+  </g>
+
+  <g stroke="#5088c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 448 C280 360 250 300 250 220"/>
+    <path d="M250 220 l-14 18 M250 220 l14 10"/>
+    <path d="M400 463 C430 400 520 340 620 300"/>
+    <path d="M620 300 l-20 8 M620 300 l-4 20"/>
+    <path d="M720 448 C760 380 800 300 820 220"/>
+    <path d="M820 220 l-18 12 M820 220 l8 18"/>
+    <path d="M500 526 C500 560 490 580 500 600" stroke="#f5f7fa" stroke-opacity="0.7" stroke-dasharray="8 10"/>
+  </g>
+
+  <rect x="64" y="620" width="300" height="36" rx="6" fill="#081830" stroke="#5088c0" stroke-opacity="0.5"/>
+  <text x="80" y="644" fill="#f5f7fa" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="1.5">16 KNIFE - SAMPLE BOARD</text>
+</svg>
