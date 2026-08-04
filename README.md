@@ -36,10 +36,19 @@ Output: `dist/`.
 
 ## Soft-launch checklist
 
-1. Replace placeholder YouTube IDs in `src/content/portfolio.ts` with Peter’s real animation uploads.
-2. Confirm per-play / batch pricing copy with Peter before publishing dollar amounts.
-3. Send a real test inquiry and confirm delivery to `pgumas27@gmail.com`.
-4. Verify HTTPS on `warriorplaydesign.com`.
+1. Confirm per-play / batch pricing copy with Peter before publishing dollar amounts.
+2. Send a real test inquiry and confirm delivery to `pgumas27@gmail.com`.
+3. Verify HTTPS on `warriorplaydesign.com` and `www.warriorplaydesign.com`.
+4. Submit the sitemap in [Google Search Console](https://search.google.com/search-console): `https://warriorplaydesign.com/sitemap-index.xml`.
+
+## SEO
+
+Ships with:
+
+- Keyword-focused title/description, canonical URL, Open Graph / Twitter cards
+- `robots.txt` + Astro-generated sitemap
+- JSON-LD for `WebSite`, `ProfessionalService`, `FAQPage`, and portfolio `VideoObject`s
+- FAQ section for coach search queries
 
 ## Scripts
 
