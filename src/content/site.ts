@@ -18,8 +18,46 @@ export const site = {
     'Delivery',
   ] as const,
   seo: {
-    title: 'Warrior Play Design — Custom Football Playbook Animation',
+    title:
+      'Warrior Play Design | Football Playbook Animation for Coaches',
     description:
-      'Custom football playbook animation for coaches. Watch samples, see per-play pricing with batch discounts, and request a quote.',
+      'Custom football playbook animation for high school and college coaches. Clear play visuals for install meetings, staff alignment, and player learning — watch samples and request a quote.',
+    keywords: [
+      'football playbook animation',
+      'football play animation',
+      'custom playbook visuals',
+      'coach play diagrams',
+      'offensive play animation',
+      'defensive play animation',
+      'high school football coaching',
+      'college football install',
+    ],
   },
+  faqs: [
+    {
+      question: 'What is football playbook animation?',
+      answer:
+        'Football playbook animation turns your offensive or defensive concepts into short, clear video visuals coaches can use for install meetings, staff alignment, and player learning.',
+    },
+    {
+      question: 'Who is Warrior Play Design for?',
+      answer:
+        'High school and college coaches and coordinators who want custom play animations that match their terminology and system — without needing a full production studio.',
+    },
+    {
+      question: 'What do I need to provide for each play?',
+      answer:
+        'For each play, send one .mp4 clip and one play-diagram image (.jpeg, .jpg, or .png). After you inquire, Peter coordinates file transfer offline (email, Drive, Dropbox, etc.).',
+    },
+    {
+      question: 'How does pricing work?',
+      answer:
+        'Work is priced per play, and batch orders receive a per-play discount. Request a quote for a single play or a discounted batch — there is no online checkout.',
+    },
+    {
+      question: 'How fast will I hear back?',
+      answer:
+        'Most inquiries receive a reply within 2 business days.',
+    },
+  ],
 };
