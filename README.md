@@ -3,7 +3,7 @@
 Marketing site for [Warrior Play Design](https://warriorplaydesign.com) — custom football playbook animation for coaches. Built with [Astro](https://astro.build) as a static site.
 
 ## Setup
-
+ 
 ```bash
 npm install
 cp .env.example .env
