@@ -70,7 +70,7 @@ const accessKey = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY ?? '';
       </button>
     </form>
 
-    <div class="contact__status" data-success hidden>
+    <div class="contact__status" data-success hidden tabindex="-1" role="status" aria-live="polite">
       <h3>Message sent</h3>
       <p>
         Thanks — Peter will follow up {site.replyExpectation}. If you need to reach him sooner,
@@ -175,8 +175,13 @@ const accessKey = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY ?? '';
           throw new Error(result.message || 'Submit failed');
         }
 
-        form.hidden = true;
+        form.setAttribute('hidden', '');
+        form.setAttribute('aria-hidden', 'true');
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sent';
         success.hidden = false;
+        success.focus?.();
+        success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } catch {
         errorBox.hidden = false;
         submitBtn.disabled = false;
@@ -195,6 +200,10 @@ const accessKey = import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY ?? '';
   .contact__form {
     display: grid;
     gap: 0.75rem;
+  }
+
+  .contact__form[hidden] {
+    display: none !important;
   }
 
   .contact__message {
