@@ -3,6 +3,8 @@ export type PortfolioItem = {
   title: string;
   description: string;
   youtubeId?: string;
+  /** ISO-8601 datetime with timezone (required for Google VideoObject). */
+  uploadDate?: string;
   tags?: string[];
 };
 
@@ -13,6 +15,7 @@ export const portfolio: PortfolioItem[] = [
     description:
       'Offensive concept animation showing 16 Knife against a 6-front look.',
     youtubeId: 'T7sNXNfmVag',
+    uploadDate: '2026-08-04T10:13:05-07:00',
     tags: ['offense'],
   },
   {
@@ -21,6 +24,7 @@ export const portfolio: PortfolioItem[] = [
     description:
       'Defensive wall concept visualized against a 5-man front.',
     youtubeId: 'axan4-uFwik',
+    uploadDate: '2026-08-04T10:28:09-07:00',
     tags: ['defense'],
   },
   {
@@ -29,6 +33,7 @@ export const portfolio: PortfolioItem[] = [
     description:
       'ISO concept animation versus a 5-3 look.',
     youtubeId: 'EyWmjBSDQzs',
+    uploadDate: '2026-08-04T10:30:03-07:00',
     tags: ['offense'],
   },
 ];
